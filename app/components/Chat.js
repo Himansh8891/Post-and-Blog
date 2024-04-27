@@ -32,7 +32,7 @@ function Chat() {
     }
   }, [state.chatMessages]);
   useEffect(() => {
-    socket.current = io("http://localhost:8080");
+    socket.current = io(process.env.BACKENDURL ||"https://mybackendforreactapp-kzyi.onrender.com");
     socket.current.on("chatFromServer", (message) => {
       setState((draft) => {
         draft.chatMessages.push(message);

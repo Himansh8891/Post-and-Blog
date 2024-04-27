@@ -18,7 +18,7 @@ import Profile from "./components/Profile";
 import EditPost from "./components/EditPost";
 import NotFound from "./components/NotFound";
 import Axios from "axios";
-Axios.defaults.baseURL = process.env.BACKENDURL || "";
+Axios.defaults.baseURL = process.env.BACKENDURL || "https://mybackendforreactapp-kzyi.onrender.com";
 const Search = React.lazy(() => import("./components/Search"));
 import { CSSTransition } from "react-transition-group";
 import LoadingDotsIcon from "./components/LoadingDotsIcon";

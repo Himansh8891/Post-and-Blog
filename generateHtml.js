@@ -5,7 +5,7 @@ import Header from "./app/components/Header";
 import LoadingDotsIcon from "./app/components/LoadingDotsIcon";
 import { StaticRouter as Router } from "react-router-dom/server";
 import StateContext from "./app/StateContext";
-import Footer from "./app/components/footer";
+import Footer from "./app/components/Footer";
 
 function Shell() {
   return (
